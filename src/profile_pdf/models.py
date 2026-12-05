@@ -109,7 +109,7 @@ class Profile(BaseModel):
 
     # Contact information
     phone: str = DEFAULT_PHONE_NUMBER
-    email: str = "martin@pythonation.de"
+    email: str = "martin@pythomation.de"
     linkedin: str = "@martin-winkel"
 
     # Links to other platforms
